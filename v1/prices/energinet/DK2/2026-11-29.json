@@ -7,8 +7,8 @@
   "kind": "wholesale day-ahead price (not what a household pays: delivery, fees and taxes are not in it)",
   "licence": "CC BY 4.0",
   "attribution": "Energinet (https://www.energidataservice.dk/); CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); prices converted to per kWh and UTC intervals",
-  "fetched_at": 1795902609.4191527,
-  "mirrored_at": 1795902609.4191527,
+  "fetched_at": 1795989223.0939229,
+  "mirrored_at": 1795989223.0939229,
   "terms": {
     "licence": "CC BY 4.0",
     "commercial_reuse": "yes",
@@ -18,7 +18,7 @@
     "note": "Distributed applications should use a mirror. Retain Energinet attribution.",
     "checked": "2026-11-19"
   },
-  "complete": false,
+  "complete": true,
   "intervals": [
     [
       1795910400.0,
@@ -570,6 +570,30 @@
       1795992300.0,
       1795993200.0,
       0.184820007,
+      "EUR"
+    ],
+    [
+      1795993200.0,
+      1795994100.0,
+      0.195690002,
+      "EUR"
+    ],
+    [
+      1795994100.0,
+      1795995000.0,
+      0.194860001,
+      "EUR"
+    ],
+    [
+      1795995000.0,
+      1795995900.0,
+      0.189190002,
+      "EUR"
+    ],
+    [
+      1795995900.0,
+      1795996800.0,
+      0.189600006,
       "EUR"
     ]
   ]
